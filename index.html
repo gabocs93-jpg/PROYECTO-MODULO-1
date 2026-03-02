@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Restaurant Detail</title>
-  <link href="./dist/output.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; }
@@ -831,28 +831,27 @@ class="border rounded-full px-5 py-2 w-64 outline-none">
 </section>
 
 
-<!-- ================= FOOTER ================= -->
-<footer class="bg-gray-200 pt-16">
+<!--  FOOTER  -->
+<footer class="bg-gray-200 w-full mt-16">
 
-  <div class="max-w-7xl mx-auto px-6">
+  <div class="max-w-7xl mx-auto px-6 py-12">
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12">
+    <!-- GRID PRINCIPAL -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 items-start">
 
-<!-- LOGO + APPS -->
-<div>
-  <h2 class="mb-6">
-    <img src="./assets/ukfooter.png" class="w-[200px] h-auto">
-  </h2>
+      <!-- LOGO -->
+      <div>
+        <img src="./assets/ukfooter.png" class="w-40 mb-6">
 
-  <!-- Botones Store -->
-  <div class="flex gap-4 mb-6">
-    <img src="./assets/png-clipart-app-store-apple-google-play-iphone-mid-autumn-lantern-text-logo.png" class="h-10">
-  </div>
+        <div class="flex gap-4 mb-6">
+          <img src="./assets/appstore.jpeg" class="h-10">
+          
+        </div>
 
-  <p class="text-sm text-gray-600">
-    Company # 490039-445, Registered with House of companies.
-  </p>
-</div>
+        <p class="text-sm text-gray-600">
+          Company # 490039-445, Registered with House of companies.
+        </p>
+      </div>
 
       <!-- NEWSLETTER -->
       <div>
@@ -863,7 +862,7 @@ class="border rounded-full px-5 py-2 w-64 outline-none">
         <div class="flex mb-4">
           <input type="email"
                  placeholder="youremail@gmail.com"
-                 class="w-full px-4 py-2 rounded-l-full outline-none text-sm">
+                 class="w-full px-4 py-2 rounded-l-full border border-gray-300 outline-none text-sm">
 
           <button class="bg-[#FC8A06] text-white px-6 rounded-r-full text-sm font-medium hover:bg-orange-600 transition">
             Subscribe
@@ -874,7 +873,6 @@ class="border rounded-full px-5 py-2 w-64 outline-none">
           We won’t spam, read our email policy.
         </p>
 
-        <!-- Redes Sociales -->
         <div class="flex gap-4">
           <img src="./assets/facebook.png" class="h-6">
           <img src="./assets/instagram.png" class="h-6">
@@ -906,19 +904,17 @@ class="border rounded-full px-5 py-2 w-64 outline-none">
       </div>
 
     </div>
-
   </div>
 
   <!-- BARRA INFERIOR -->
-  <div class="bg-[#0F172A] text-white mt-16">
-
+  <div class="bg-[#0F172A] text-white">
     <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
 
       <p class="text-sm">
         Order.uk Copyright 2024. All Rights Reserved.
       </p>
 
-      <div class="flex gap-6 text-sm text-gray-300">
+      <div class="flex flex-wrap gap-6 text-sm text-gray-300">
         <a href="#" class="hover:text-white">Privacy Policy</a>
         <a href="#" class="hover:text-white">Terms</a>
         <a href="#" class="hover:text-white">Pricing</a>
@@ -926,10 +922,8 @@ class="border rounded-full px-5 py-2 w-64 outline-none">
       </div>
 
     </div>
-
   </div>
 
 </footer>
-
 </body>
 </html>
